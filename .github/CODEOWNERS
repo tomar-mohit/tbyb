@@ -1,0 +1,5 @@
+# Launching under the personal account (tomar-mohit); transfer to the
+# takebackyourbrain org later and update ownership then.
+# Public repos on GitHub Free: rulesets + CODEOWNERS review work; set
+# "Require review from Code Owners" once a second maintainer exists.
+* @tomar-mohit

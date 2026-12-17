@@ -1,0 +1,12 @@
+TBYB protocol text (the `protocol/` directory) is dedicated to the public
+domain under CC0 1.0 Universal: maximize paste-ability, no permission needed.
+
+The person who associated a work with this deed has dedicated the work to
+the public domain by waiving all of his or her rights to the work worldwide
+under copyright law, including all related and neighboring rights, to the
+extent allowed by law.
+
+Full legal code: https://creativecommons.org/publicdomain/zero/1.0/legalcode.txt
+
+Note: the TBYB NAME is governed separately by legal/NAME-POLICY.md. CC0
+covers the text, not the brand.

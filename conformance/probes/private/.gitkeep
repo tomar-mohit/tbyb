@@ -1,0 +1,4 @@
+# Private holdout probes live here (maintainer-only, never committed).
+# The holdout set (5 probes: post-compaction drift, multi-turn drift,
+# agentic handoff, non-English/localized, low-confrontation/a11y) is
+# rotated quarterly; maintainers summarize results with CIs only.

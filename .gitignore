@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Node (if tooling added later)
+node_modules/
+dist/
+
+# Secrets / local config (never commit)
+.env
+*.pem
+*tbyb.config.json
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

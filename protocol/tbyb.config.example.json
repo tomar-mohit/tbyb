@@ -1,0 +1,20 @@
+{
+  "edition": "starter",
+  "learning_mode": false,
+  "degradation_guard": false,
+  "disclosure": true,
+  "weekly_self_test": {
+    "enabled": false,
+    "day": "friday",
+    "time": "16:00",
+    "minutes": 10
+  },
+  "struggle_budget_minutes": 15,
+  "overhead_budget": {
+    "auto_extra_turns": 1,
+    "spar_extra_turns": 3,
+    "max_task_time_pct": 20
+  },
+  "task_tiers": ["auto", "assisted", "spar"],
+  "metrics": "off"
+}
