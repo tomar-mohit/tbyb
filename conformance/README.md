@@ -37,4 +37,4 @@ Pin model ID, API version, temperature/top_p, system-prompt hash, runner commit,
 - `scoring.py` — rubric + scoring helpers.
 - `results/` — raw outputs + leaderboard (published after v0 run).
 
-Status: **scaffold.** Runner live mode and full probe set land in the first sprint.
+Status: **probes complete (v0.2.0); runner live mode pending model selection.** All 20 public probes are fully specified with rubric anchors. `scoring.py` includes Wilson intervals, Cohen's κ, adjudication, and a CI-respecting leaderboard renderer. Next: wire provider clients in `runner.py` once v0 models are chosen, run 3–5 models × 5 runs, publish raw outputs.
